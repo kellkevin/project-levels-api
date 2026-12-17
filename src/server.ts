@@ -14,9 +14,7 @@ async function main() {
     if(!uri) throw new Error('MONGODB_URI is not defined in environment variables');
 
     const parsed = new URL(uri.replace('mongodb+srv://', 'https://'));
-    console.log('user:', parsed.username, 'host:', parsed.host);
-    console.log('password length:', decodeURIComponent(parsed.password).length);
-    
+  
     await mongoose.connect(uri);
     const port = process.env.PORT || 3000;
 
