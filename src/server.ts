@@ -9,7 +9,7 @@ app.listen(port, () => console.log(`Server is running on port ${port}`));
 
 async function main() {
     const uri = process.env.MONGODB_URI;
-    console.log(`Connecting to MongoDB at ${uri}`);
+    console.log(`Connecting to MongoDB`);
     
     if(!uri) throw new Error('MONGODB_URI is not defined in environment variables');
 
